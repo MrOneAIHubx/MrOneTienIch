@@ -1,5 +1,5 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/MrOneAIHubx/MrOneTienIch/releases/download/v1.0.7/MrOneTienIch_Setup_1.0.7.exe",
-  "notes": "- Đổi phím tải video YouTube MP4 sang F7 để tránh trùng nút tải lại trang. F6 vẫn tải MP3."
+  "version": "1.0.8",
+  "url": "https://github.com/MrOneAIHubx/MrOneTienIch/releases/download/v1.0.8/MrOneTienIch_Setup_1.0.8.exe",
+  "notes": "- Ctrl+Q mở bộ tách tài khoản từ clipboard.\n- Tách email, mật khẩu, 2FA và mail khôi phục thành bốn cột để dán hàng loạt vào Sheet."
 }
